@@ -12,22 +12,22 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "chart.js": "^4.6.1",
-    "highlight.js": "^11.12.0",
+    "chart.js": "^4.6.3",
+    "highlight.js": "^11.13.0",
     "lucide-vue-next": "^1.0.0",
-    "marked": "^18.2.0",
-    "reka-ui": "^2.11.0",
-    "vue": "^3.5.45",
-    "vue-chartjs": "^5.3.4",
-    "vue-router": "^5.5.1"
+    "marked": "^18.4.2",
+    "reka-ui": "^2.12.0",
+    "vue": "^3.5.48",
+    "vue-chartjs": "^5.3.7",
+    "vue-router": "^5.7.6"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
-    "@vitejs/plugin-vue": "^6.0.11",
+    "@playwright/test": "^1.66.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vue/test-utils": "^2.6.0",
-    "jsdom": "^31.0.1",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.1"
+    "jsdom": "^31.3.0",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "js-beautify": {
